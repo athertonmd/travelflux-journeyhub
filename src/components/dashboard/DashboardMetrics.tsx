@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import DashboardCard from '@/components/DashboardCard';
 import { Map, Users, CreditCard } from 'lucide-react';
 import { useCredits } from '@/hooks/useCredits';
